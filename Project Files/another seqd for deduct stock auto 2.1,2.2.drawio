@@ -1,0 +1,161 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="l8GlEGlMsRzZi_yEgy6z">
+    <mxGraphModel dx="1408" dy="1567" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title_1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" value="SD2.1 Deduct Stock Automatically (2.1 and 2.2)" vertex="1">
+          <mxGeometry height="30" width="480" x="30" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_ctrl1" parent="1" style="shape=umlControl;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="1.6 Update Order Status" vertex="1">
+          <mxGeometry height="55" width="50" x="95" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ctrl1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="155" as="sourcePoint" />
+            <mxPoint x="120" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ctrl2" parent="1" style="shape=umlControl;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="2.1 Deduct Stock&#xa;Automatically" vertex="1">
+          <mxGeometry height="55" width="50" x="295" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ctrl2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="155" as="sourcePoint" />
+            <mxPoint x="320" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ctrl3" parent="1" style="shape=umlControl;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="2.2 Update Stock Levels" vertex="1">
+          <mxGeometry height="55" width="50" x="495" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ctrl3" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="155" as="sourcePoint" />
+            <mxPoint x="520" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ent1" parent="1" style="shape=umlEntity;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="DS8 RECIPE" vertex="1">
+          <mxGeometry height="55" width="50" x="695" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ent1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="155" as="sourcePoint" />
+            <mxPoint x="720" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ent2" parent="1" style="shape=umlEntity;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="DS5 ADD_ON" vertex="1">
+          <mxGeometry height="55" width="50" x="895" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ent2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="155" as="sourcePoint" />
+            <mxPoint x="920" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ent3" parent="1" style="shape=umlEntity;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="DS10&#xa;STOCK_RESERVATION" vertex="1">
+          <mxGeometry height="55" width="50" x="1115" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ent3" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="155" as="sourcePoint" />
+            <mxPoint x="1140" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ent4" parent="1" style="shape=umlEntity;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="DS9 INGREDIENT" vertex="1">
+          <mxGeometry height="55" width="50" x="1315" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ent4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1340" y="155" as="sourcePoint" />
+            <mxPoint x="1340" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="act_ctrl2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="520" width="10" x="315" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ent1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="715" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ent2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="915" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ent3" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="1135" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ctrl3" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="515" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Completed order data">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="120" y="200" as="sourcePoint" />
+            <mxPoint x="315" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg2" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Get recipe ingredients">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="325" y="230" as="sourcePoint" />
+            <mxPoint x="715" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg3" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;" value="Recipe ingredient">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="715" y="270" as="sourcePoint" />
+            <mxPoint x="325" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg4" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Get add-on items">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="325" y="310" as="sourcePoint" />
+            <mxPoint x="915" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg5" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;" value="Add-on item details">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="915" y="350" as="sourcePoint" />
+            <mxPoint x="325" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg6" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Get reserved stock">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="325" y="390" as="sourcePoint" />
+            <mxPoint x="1135" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg7" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;" value="Reserved stock details">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="1135" y="430" as="sourcePoint" />
+            <mxPoint x="325" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg8" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" value="Calculate deductions">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="510" />
+              <mxPoint x="375" y="550" />
+            </Array>
+            <mxPoint x="325" y="510" as="sourcePoint" />
+            <mxPoint x="325" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Calculated deductions details">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="325" y="620" as="sourcePoint" />
+            <mxPoint x="515" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Committed reservation status">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="525" y="750" as="sourcePoint" />
+            <mxPoint x="1140" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg11" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Update stock information">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="525" y="820" as="sourcePoint" />
+            <mxPoint x="1340" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

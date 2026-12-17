@@ -1,0 +1,253 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="TszbyMHbYim9HePqbVqr">
+    <mxGraphModel dx="2097" dy="3137" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diag_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;" value="Class Diagram of SipTrack" vertex="1">
+          <mxGeometry height="36" width="950" x="68" y="-16" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_OrderManager" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e8f0fe;strokeColor=#1a73e8;whiteSpace=wrap;html=1;" value="&lt;&lt;Control&gt;&gt;&#xa;OrderManager" vertex="1">
+          <mxGeometry height="175" width="330" x="100" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="om_ops" parent="cls_OrderManager" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+receiveAndValidateOrder() : Order&#xa;+reserveStock(order) : boolean&#xa;+calculateOrderTotal(order) : decimal&#xa;+processPayment(order, method, amountPaid) : Payment&#xa;+generateReceipt(order) : Receipt&#xa;+updateOrderStatus(orderID, status) : void" vertex="1">
+          <mxGeometry height="133" width="330" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_InventoryManager" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e8f0fe;strokeColor=#1a73e8;whiteSpace=wrap;html=1;" value="&lt;&lt;Control&gt;&gt;&#xa;InventoryManager" vertex="1">
+          <mxGeometry height="125" width="330" x="100" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="im_ops" parent="cls_InventoryManager" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+deductStockAutomatically(order) : void&#xa;+updateStockLevels() : void&#xa;+maintainStockAndMenuData() : void" vertex="1">
+          <mxGeometry height="83" width="330" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_PurchasingManager" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e8f0fe;strokeColor=#1a73e8;whiteSpace=wrap;html=1;" value="&lt;&lt;Control&gt;&gt;&#xa;PurchasingManager" vertex="1">
+          <mxGeometry height="125" width="330" x="100" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="pm_ops" parent="cls_PurchasingManager" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+generateLowStockAlert() : void&#xa;+generatePurchaseOrder() : PurchaseOrder&#xa;+receiveDelivery(poID) : void" vertex="1">
+          <mxGeometry height="83" width="330" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_ReportManager" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e8f0fe;strokeColor=#1a73e8;whiteSpace=wrap;html=1;" value="&lt;&lt;Control&gt;&gt;&#xa;ReportManager" vertex="1">
+          <mxGeometry height="125" width="330" x="100" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="rm_ops" parent="cls_ReportManager" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+generateDailyReport(dateRange) : Report&#xa;+generateMonthlyReport(month) : Report&#xa;+exportAuditSummary(format) : File" vertex="1">
+          <mxGeometry height="83" width="330" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_Role" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS2&gt;&gt;&#xa;Role" vertex="1">
+          <mxGeometry height="100" width="220" x="660" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="role_attr" parent="cls_Role" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int roleID&#xa;+string roleName" vertex="1">
+          <mxGeometry height="58" width="220" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_User" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS1&gt;&gt;&#xa;User" vertex="1">
+          <mxGeometry height="145" width="220" x="660" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="user_attr" parent="cls_User" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int userID&#xa;+string name&#xa;+string username&#xa;+string password&#xa;+int roleID" vertex="1">
+          <mxGeometry height="103" width="220" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_Order" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS3&gt;&gt;&#xa;Order" vertex="1">
+          <mxGeometry height="145" width="220" x="660" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="order_attr" parent="cls_Order" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int orderID&#xa;+date orderDate&#xa;+decimal orderAmount&#xa;+string orderStatus&#xa;+int userID" vertex="1">
+          <mxGeometry height="103" width="220" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_Payment" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS11&gt;&gt;&#xa;Payment" vertex="1">
+          <mxGeometry height="145" width="220" x="660" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="pay_attr" parent="cls_Payment" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int paymentID&#xa;+string method&#xa;+decimal amountPaid&#xa;+decimal changeAmount&#xa;+date paymentDate" vertex="1">
+          <mxGeometry height="103" width="220" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_AuditLog" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS15&gt;&gt;&#xa;AuditLog" vertex="1">
+          <mxGeometry height="125" width="220" x="660" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="audit_attr" parent="cls_AuditLog" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int logID&#xa;+string action&#xa;+string parameters&#xa;+datetime time" vertex="1">
+          <mxGeometry height="83" width="220" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_OrderItem" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS4&gt;&gt;&#xa;OrderItem" vertex="1">
+          <mxGeometry height="115" width="220" x="1140" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="oi_attr" parent="cls_OrderItem" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int orderItemID&#xa;+int quantity&#xa;+decimal subtotal" vertex="1">
+          <mxGeometry height="73" width="220" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_OrderItemAddOn" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS6&gt;&gt;&#xa;OrderItemAddOn" vertex="1">
+          <mxGeometry height="90" width="220" x="1140" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="oia_attr" parent="cls_OrderItemAddOn" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int quantity" vertex="1">
+          <mxGeometry height="48" width="220" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_MenuItem" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS7&gt;&gt;&#xa;MenuItem" vertex="1">
+          <mxGeometry height="130" width="220" x="1140" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="mi_attr" parent="cls_MenuItem" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int menuItemID&#xa;+string name&#xa;+decimal price&#xa;+boolean isAvailable" vertex="1">
+          <mxGeometry height="88" width="220" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_Recipe" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS8&gt;&gt;&#xa;Recipe" vertex="1">
+          <mxGeometry height="100" width="220" x="1140" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="rec_attr" parent="cls_Recipe" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int recipeID&#xa;+decimal quantityRequired" vertex="1">
+          <mxGeometry height="58" width="220" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_AddOn" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS5&gt;&gt;&#xa;AddOn" vertex="1">
+          <mxGeometry height="130" width="220" x="1140" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="ao_attr" parent="cls_AddOn" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int addOnID&#xa;+string name&#xa;+decimal price&#xa;+decimal quantityUsed" vertex="1">
+          <mxGeometry height="88" width="220" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_StockReservation" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS10&gt;&gt;&#xa;StockReservation" vertex="1">
+          <mxGeometry height="115" width="230" x="1620" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="sr_attr" parent="cls_StockReservation" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int reservationID&#xa;+decimal reservedQty&#xa;+string status" vertex="1">
+          <mxGeometry height="73" width="230" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_Supplier" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS12&gt;&gt;&#xa;Supplier" vertex="1">
+          <mxGeometry height="115" width="230" x="1620" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="sup_attr" parent="cls_Supplier" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int supplierID&#xa;+string name&#xa;+string contact" vertex="1">
+          <mxGeometry height="73" width="230" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_PurchaseOrder" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS13&gt;&gt;&#xa;PurchaseOrder" vertex="1">
+          <mxGeometry height="145" width="230" x="1620" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="po_attr" parent="cls_PurchaseOrder" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int poID&#xa;+date poDate&#xa;+string approvalStatus&#xa;+string receivedStatus&#xa;+string invoiceNo" vertex="1">
+          <mxGeometry height="103" width="230" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_POItem" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS14&gt;&gt;&#xa;POItem" vertex="1">
+          <mxGeometry height="130" width="230" x="1620" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="poi_attr" parent="cls_POItem" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int poItemID&#xa;+decimal qtyOrdered&#xa;+decimal qtyReceived&#xa;+decimal unitCost" vertex="1">
+          <mxGeometry height="88" width="230" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_Ingredient" parent="1" style="swimlane;fontStyle=1;horizontal=1;startSize=42;collapsible=0;fillColor=#e6f4ea;strokeColor=#1e8e3e;whiteSpace=wrap;html=1;" value="&lt;&lt;Entity DS9&gt;&gt;&#xa;Ingredient" vertex="1">
+          <mxGeometry height="180" width="230" x="1620" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="ing_attr" parent="cls_Ingredient" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;whiteSpace=wrap;html=1;" value="+int ingredientID&#xa;+string name&#xa;+string unit&#xa;+decimal stockQuantity&#xa;+decimal reservedQuantity&#xa;+decimal reorderLevel&#xa;+decimal averageCost" vertex="1">
+          <mxGeometry height="138" width="230" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_role_user" edge="1" parent="1" source="cls_Role" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_User" value="assigned to">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_user_order" edge="1" parent="1" source="cls_User" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_Order" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_user_audit" edge="1" parent="1" source="cls_User" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_AuditLog" value="triggers">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="400" />
+              <mxPoint x="520" y="1200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_order_payment" edge="1" parent="1" source="cls_Order" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_Payment" value="paid by">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_order_orderitem" edge="1" parent="1" source="cls_Order" style="endArrow=diamond;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_OrderItem" value="contains">
+          <mxGeometry relative="1" x="0.0862" as="geometry">
+            <Array as="points">
+              <mxPoint x="1033.3" y="718.2" />
+              <mxPoint x="1033.3" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_order_stockres" edge="1" parent="1" source="cls_Order" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_StockReservation" value="reserves">
+          <mxGeometry relative="1" x="0.0026" as="geometry">
+            <Array as="points">
+              <mxPoint x="941.8" y="682.5" />
+              <mxPoint x="941.8" y="90.8" />
+              <mxPoint x="1735" y="90.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_oi_oia" edge="1" parent="1" source="cls_OrderItem" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_OrderItemAddOn" value="has">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_oi_mi" edge="1" parent="1" source="cls_OrderItem" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_MenuItem" value="refers to">
+          <mxGeometry relative="1" x="-0.0524" as="geometry">
+            <Array as="points">
+              <mxPoint x="1077.4" y="204.7" />
+              <mxPoint x="1077.4" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_oia_ao" edge="1" parent="1" source="cls_OrderItemAddOn" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_AddOn" value="refers to">
+          <mxGeometry relative="1" x="0.0342" as="geometry">
+            <Array as="points">
+              <mxPoint x="1450" y="405" />
+              <mxPoint x="1450" y="1120.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_mi_rec" edge="1" parent="1" source="cls_MenuItem" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_Recipe" value="defined by">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_rec_ing" edge="1" parent="1" source="cls_Recipe" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_Ingredient" value="requires">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1088.1" y="900" />
+              <mxPoint x="1088.1" y="1283.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_ao_ing" edge="1" parent="1" source="cls_AddOn" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_Ingredient" value="consumes">
+          <mxGeometry relative="1" x="-0.1335" as="geometry">
+            <Array as="points">
+              <mxPoint x="1485" y="1192.7" />
+              <mxPoint x="1485" y="1197.1" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_sr_ing" edge="1" parent="1" source="cls_StockReservation" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_Ingredient" value="holds">
+          <mxGeometry relative="1" x="0.1902" as="geometry">
+            <Array as="points">
+              <mxPoint x="2079.7" y="167.5" />
+              <mxPoint x="2079.7" y="1225.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_sup_po" edge="1" parent="1" source="cls_Supplier" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_PurchaseOrder" value="receives">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_po_poi" edge="1" parent="1" source="cls_PurchaseOrder" style="endArrow=diamond;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_POItem" value="lists">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_poi_ing" edge="1" parent="1" source="cls_POItem" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#333333;" target="cls_Ingredient" value="restocks">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dep_om_order" edge="1" parent="1" source="cls_OrderManager" style="endArrow=open;dashed=1;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#1a73e8;" target="cls_Order" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="205" />
+              <mxPoint x="560" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dep_im_ing" edge="1" parent="1" source="cls_InventoryManager" style="endArrow=open;dashed=1;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#1a73e8;" target="cls_Ingredient" value="">
+          <mxGeometry relative="1" x="0.1181" as="geometry">
+            <Array as="points">
+              <mxPoint x="62" y="532.5" />
+              <mxPoint x="62" y="1350" />
+              <mxPoint x="1735" y="1350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dep_pm_po" edge="1" parent="1" source="cls_PurchasingManager" style="endArrow=open;dashed=1;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#1a73e8;" target="cls_PurchaseOrder" value="">
+          <mxGeometry relative="1" x="0.1173" as="geometry">
+            <Array as="points">
+              <mxPoint x="462.7" y="852.5" />
+              <mxPoint x="462.7" y="397.8" />
+              <mxPoint x="64.1" y="397.8" />
+              <mxPoint x="64.1" y="51.1" />
+              <mxPoint x="1984.1" y="51.1" />
+              <mxPoint x="1984.1" y="682.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dep_rm_audit" edge="1" parent="1" source="cls_ReportManager" style="endArrow=open;dashed=1;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#1a73e8;" target="cls_AuditLog" value="">
+          <mxGeometry relative="1" x="-0.0787" as="geometry">
+            <Array as="points">
+              <mxPoint x="265" y="1294.9" />
+              <mxPoint x="770" y="1294.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

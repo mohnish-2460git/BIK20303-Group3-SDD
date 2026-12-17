@@ -1,0 +1,133 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="JxgyqoGK6nqmbFTyZ_7z">
+    <mxGraphModel dx="1520" dy="1528" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;" value="Level-1 Data Flow Diagram for Report Generation Module" vertex="1">
+          <mxGeometry height="32" width="760" x="425" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;" value="Cafe Admin" vertex="1">
+          <mxGeometry height="64" width="190" x="100" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;" value="Cafe Owner" vertex="1">
+          <mxGeometry height="64" width="190" x="100" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="p41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;" value="4.1&#xa;Generate Daily Operational Report" vertex="1">
+          <mxGeometry height="68" width="230" x="540" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="p42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;" value="4.2&#xa;Generate Monthly Financial Report" vertex="1">
+          <mxGeometry height="68" width="230" x="540" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;" value="4.3&#xa;Export Audit-Ready Summaries" vertex="1">
+          <mxGeometry height="68" width="230" x="540" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="ds3" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#000000;align=left;spacingLeft=10;fontStyle=1;fontSize=15;" value="DS3 | ORDER" vertex="1">
+          <mxGeometry height="38" width="240" x="535" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="ds11" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#000000;align=left;spacingLeft=10;fontStyle=1;fontSize=15;" value="DS11 | PAYMENT" vertex="1">
+          <mxGeometry height="38" width="240" x="967" y="427" as="geometry" />
+        </mxCell>
+        <mxCell id="ds13" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#000000;align=left;spacingLeft=10;fontStyle=1;fontSize=15;" value="DS13 | PURCHASE_ORDER" vertex="1">
+          <mxGeometry height="38" width="250" x="962" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="ds14" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#000000;align=left;spacingLeft=10;fontStyle=1;fontSize=15;" value="DS14 | PO_ITEM" vertex="1">
+          <mxGeometry height="38" width="240" x="1100" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="ds15" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#000000;align=left;spacingLeft=10;fontStyle=1;fontSize=15;" value="DS15 | AUDIT_LOG" vertex="1">
+          <mxGeometry height="40" width="240" x="1170" y="954" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin_41_req" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;entryX=0;entryY=0.25;edgeStyle=orthogonalEdgeStyle;fontSize=15;" target="p41" value="Report Type and Date Range">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_41_admin_rep" edge="1" parent="1" source="p41" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.75;entryX=1;entryY=0.75;edgeStyle=orthogonalEdgeStyle;fontSize=15;" target="admin" value="Daily Report Details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_owner_41_req" edge="1" parent="1" source="owner" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.058;entryY=0.987;edgeStyle=orthogonalEdgeStyle;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=15;" target="p41" value="Report Type and Date Range">
+          <mxGeometry relative="1" x="0.042" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="307.5" />
+              <mxPoint x="553.3" y="307.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_41_owner_rep" edge="1" parent="1" source="p41" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;entryX=0.75;entryY=0;edgeStyle=orthogonalEdgeStyle;exitDx=0;exitDy=0;fontSize=15;" target="owner" value="Daily Report Information">
+          <mxGeometry relative="1" x="0.0301" as="geometry">
+            <Array as="points">
+              <mxPoint x="599.3" y="248" />
+              <mxPoint x="599.3" y="380" />
+              <mxPoint x="242.5" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ds3_41" edge="1" parent="1" source="ds3" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;edgeStyle=orthogonalEdgeStyle;entryDx=0;entryDy=0;exitDx=0;exitDy=0;fontSize=15;" target="p41" value="Sales Log Details (orderID, orderAmount, orderDate, orderStatus)">
+          <mxGeometry relative="1" x="-0.0238" as="geometry" />
+        </mxCell>
+        <mxCell id="e_41_42_rev" edge="1" parent="1" source="p41" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;edgeStyle=orthogonalEdgeStyle;fontSize=15;" target="p42" value="Daily Revenue Data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_owner_42_req" edge="1" parent="1" source="owner" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;entryX=0;entryY=0.25;edgeStyle=orthogonalEdgeStyle;entryDx=0;entryDy=0;fontSize=15;" target="p42" value="Monthly Report Request">
+          <mxGeometry relative="1" x="-0.0856" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="776" />
+              <mxPoint x="400" y="557" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_42_owner_rep" edge="1" parent="1" source="p42" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.25;entryX=1;entryY=0.75;edgeStyle=orthogonalEdgeStyle;fontSize=15;" target="owner" value="Monthly Report Details">
+          <mxGeometry relative="1" x="0.002" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="588.6" />
+              <mxPoint x="489.1" y="588.6" />
+              <mxPoint x="489.1" y="808" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ds11_42" edge="1" parent="1" source="ds11" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;entryX=0.75;entryY=0;edgeStyle=orthogonalEdgeStyle;entryDx=0;entryDy=0;fontSize=15;" target="p42" value="Payment Details">
+          <mxGeometry relative="1" x="-0.0756" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ds13_42" edge="1" parent="1" source="ds13" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;entryX=1;entryY=0.25;edgeStyle=orthogonalEdgeStyle;entryDx=0;entryDy=0;fontSize=15;" target="p42" value="Received Order Details">
+          <mxGeometry relative="1" x="0.0694" as="geometry">
+            <Array as="points">
+              <mxPoint x="962" y="519" />
+              <mxPoint x="785.4" y="519" />
+              <mxPoint x="785.4" y="557" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ds14_42" edge="1" parent="1" source="ds14" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;entryX=1;entryY=0.8;fontSize=15;" target="p42" value="Restock Cost Data (qtyReceived, unitCost)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_42_43" edge="1" parent="1" source="p42" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;edgeStyle=orthogonalEdgeStyle;fontSize=15;" target="p43" value="Moving Profit Margins">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_owner_43_req" edge="1" parent="1" source="owner" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0;entryY=0.25;edgeStyle=orthogonalEdgeStyle;exitDx=0;exitDy=0;fontSize=15;" target="p43" value="Export Request (PDF or Excel)">
+          <mxGeometry relative="1" x="-0.0962" as="geometry" />
+        </mxCell>
+        <mxCell id="e_43_owner_sheets" edge="1" parent="1" source="p43" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.75;entryX=0.25;entryY=1;edgeStyle=orthogonalEdgeStyle;entryDx=0;entryDy=0;fontSize=15;" target="owner" value="Filtered Data Sheets">
+          <mxGeometry relative="1" x="-0.1707" as="geometry" />
+        </mxCell>
+        <mxCell id="e_41_ds15" edge="1" parent="1" source="p41" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.75;entryX=0.75;entryY=0;edgeStyle=orthogonalEdgeStyle;entryDx=0;entryDy=0;fontSize=15;" target="ds15" value="Report Log Entry (userID, action, parameters, time)">
+          <mxGeometry relative="1" x="-0.0821" as="geometry" />
+        </mxCell>
+        <mxCell id="e_42_ds15" edge="1" parent="1" source="p42" style="endArrow=classic;html=1;rounded=0;exitX=0.75;exitY=1;entryX=0.5;entryY=0;edgeStyle=orthogonalEdgeStyle;exitDx=0;exitDy=0;fontSize=15;" target="ds15" value="">
+          <mxGeometry relative="1" x="-0.0883" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="608" />
+              <mxPoint x="740" y="915" />
+              <mxPoint x="1290" y="915" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oHnePCOqTe1Dv0FD1pQM-4" connectable="0" parent="e_42_ds15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;" value="Report Log Entry (userID, action, parameters, time)" vertex="1">
+          <mxGeometry relative="1" x="0.3037" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_43_ds15" edge="1" parent="1" source="p43" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;fontSize=15;" target="ds15" value="Report Log Entry (userID, action, parameters, time)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

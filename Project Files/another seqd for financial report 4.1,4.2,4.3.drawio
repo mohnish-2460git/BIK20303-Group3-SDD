@@ -1,0 +1,223 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="lQLPKa4NkDLUmNQEEs_1">
+    <mxGraphModel dx="1648" dy="1852" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title_1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" value="SD4 Manage Financial Report (4.1, 4.2 and 4.3)" vertex="1">
+          <mxGeometry height="30" width="460" x="30" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_actor1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Cafe Admin" vertex="1">
+          <mxGeometry height="55" width="30" x="75" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_actor1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="90" y="155" as="sourcePoint" />
+            <mxPoint x="90" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_actor2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Cafe Owner" vertex="1">
+          <mxGeometry height="55" width="30" x="165" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_actor2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="155" as="sourcePoint" />
+            <mxPoint x="180" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ctrl1" parent="1" style="shape=umlControl;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="4.1 Generate Daily Operational&#xa;Report" vertex="1">
+          <mxGeometry height="55" width="50" x="315" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ctrl1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="155" as="sourcePoint" />
+            <mxPoint x="340" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ctrl2" parent="1" style="shape=umlControl;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="4.2 Generate Monthly Financial&#xa;Report" vertex="1">
+          <mxGeometry height="55" width="50" x="515" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ctrl2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="155" as="sourcePoint" />
+            <mxPoint x="540" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ctrl3" parent="1" style="shape=umlControl;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="4.3 Export Audit-Ready&#xa;Summaries" vertex="1">
+          <mxGeometry height="55" width="50" x="715" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ctrl3" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="155" as="sourcePoint" />
+            <mxPoint x="740" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ent1" parent="1" style="shape=umlEntity;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="DS3 ORDER" vertex="1">
+          <mxGeometry height="55" width="50" x="915" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ent1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940" y="155" as="sourcePoint" />
+            <mxPoint x="940" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ent2" parent="1" style="shape=umlEntity;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="DS11 PAYMENT" vertex="1">
+          <mxGeometry height="55" width="50" x="1115" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ent2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="155" as="sourcePoint" />
+            <mxPoint x="1140" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ent3" parent="1" style="shape=umlEntity;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="DS13 PURCHASE_ORDER,&#xa;DS14 PO_ITEM" vertex="1">
+          <mxGeometry height="55" width="50" x="1335" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ent3" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1360" y="155" as="sourcePoint" />
+            <mxPoint x="1360" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ent4" parent="1" style="shape=umlEntity;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;whiteSpace=wrap;" value="DS15 AUDIT_LOG" vertex="1">
+          <mxGeometry height="55" width="50" x="1535" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="life_ent4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1560" y="155" as="sourcePoint" />
+            <mxPoint x="1560" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sec1_banner" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#000000;fontStyle=0;" value="Daily report (Admin or Owner)" vertex="1">
+          <mxGeometry height="24" width="530" x="50" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ctrl1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="295" width="10" x="335" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ent1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="935" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_d1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Report type and date range">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="90" y="225" as="sourcePoint" />
+            <mxPoint x="335" y="225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_d2" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Get sales log">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="345" y="260" as="sourcePoint" />
+            <mxPoint x="935" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_d3" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;" value="Sales log details">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="935" y="300" as="sourcePoint" />
+            <mxPoint x="345" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_d4" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;" value="Daily report details">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="335" y="365" as="sourcePoint" />
+            <mxPoint x="90" y="365" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_d5" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Report log entry (userID, action, parameters, time)">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="345" y="450" as="sourcePoint" />
+            <mxPoint x="1560" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sec2_banner" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#000000;fontStyle=0;" value="Monthly report (Owner)" vertex="1">
+          <mxGeometry height="24" width="530" x="50" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ctrl2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="395" width="10" x="535" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ent2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="1135" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ent3" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="1355" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_m1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Monthly report request">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="180" y="595" as="sourcePoint" />
+            <mxPoint x="535" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_m2" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Daily revenue data">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="340" y="640" as="sourcePoint" />
+            <mxPoint x="535" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_m3" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Get payment details">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="545" y="690" as="sourcePoint" />
+            <mxPoint x="1135" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_m4" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;" value="Payment details">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="1135" y="730" as="sourcePoint" />
+            <mxPoint x="545" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_m5" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Get received orders and restock costs">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="545" y="760" as="sourcePoint" />
+            <mxPoint x="1355" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_m6" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;" value="Received order details, restock cost data">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="1355" y="800" as="sourcePoint" />
+            <mxPoint x="545" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_m7" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;" value="Monthly report details">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="535" y="860" as="sourcePoint" />
+            <mxPoint x="180" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_m8" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Report log entry">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="545" y="935" as="sourcePoint" />
+            <mxPoint x="1560" y="935" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sec3_banner" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#000000;fontStyle=0;" value="Export (Owner)" vertex="1">
+          <mxGeometry height="24" width="760" x="50" y="1025" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ctrl3" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="170" width="10" x="735" y="1065" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_e1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Export request (PDF or Excel)">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="180" y="1065" as="sourcePoint" />
+            <mxPoint x="735" y="1065" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_e2" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Moving profit margins">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="540" y="1105" as="sourcePoint" />
+            <mxPoint x="735" y="1105" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_e3" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;" value="Filtered data sheets">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="735" y="1150" as="sourcePoint" />
+            <mxPoint x="180" y="1150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_e4" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;" value="Report Log Entry">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="745" y="1205" as="sourcePoint" />
+            <mxPoint x="1560" y="1205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
