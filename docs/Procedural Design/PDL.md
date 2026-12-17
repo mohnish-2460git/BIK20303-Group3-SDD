@@ -5,8 +5,9 @@ Order Management and Payment
 Verify Stock
 Process 1.1, and 1.2
 PROCEDURE VerifyAndReserveOrder (IN orderDetails, IN userID, OUT reservationStatus)
-    DECLARE staffRole,userRole AS STRING
-    DECLARE itemPrices, addOnDetails AS LIST
+    DECLARE staffRole AS STRING
+    DECLARE itemPrices AS LIST
+    DECLARE orderID AS INT
     DECLARE recipeReqs AS DOUBLE
 
     START
