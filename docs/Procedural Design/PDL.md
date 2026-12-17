@@ -4,7 +4,9 @@ Instead of calculating stock manually at the end of the day, SipTrack automatica
 Order Management and Payment
 Verify Stock
 Process 1.1, and 1.2
-
+    DECLARE itemPrices AS LIST
+    DECLARE orderID AS INT
+    DECLARE recipeReqs, currentStock AS DOUBLE
 
     START
         // Process 1.1: Receive and Validate Order
